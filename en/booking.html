@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -18,18 +18,17 @@
   <nav class="navbar navbar-expand-md navbar-dark fixed-top">
     <div class="container">
       <a class="navbar-brand" href="./index.html">BLADES</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Přepnout navigaci">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navbarCollapse">
         <ul class="navbar-nav ms-auto mb-2 mb-md-0 gap-md-2">
-          <li class="nav-item"><a class="nav-link" href="./index.html"><i class="bi bi-house-door me-1"></i>HOME</a></li>
-          <li class="nav-item"><a class="nav-link" href="./about.html"><i class="bi bi-people me-1"></i>ABOUT</a></li>
-          <li class="nav-item"><a class="nav-link" href="./concerts.html"><i class="bi bi-calendar-event me-1"></i>CONCERTS</a></li>
+          <li class="nav-item"><a class="nav-link" href="./index.html"><i class="bi bi-house-door me-1"></i>Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="./about.html"><i class="bi bi-people me-1"></i>About</a></li>
+          <li class="nav-item"><a class="nav-link" href="./concerts.html"><i class="bi bi-calendar-event me-1"></i>Concerts</a></li>
           <li class="nav-item"><a class="nav-link" href="./music.html"><i class="bi bi-vinyl me-1"></i>Music</a></li>
           <li class="nav-item"><a class="nav-link" href="./gallery.html"><i class="bi bi-camera me-1"></i>Gallery</a></li>
           <li class="nav-item"><a class="nav-link active" aria-current="page" href="./booking.html"><i class="bi bi-stars me-1"></i>Join Us</a></li>
-
           <li class="nav-item ms-md-2">
             <a class="nav-link font-mono text-purple fw-bold" href="../booking.html">CZ</a>
           </li>
@@ -54,27 +53,26 @@
         <p class="footer-stars mb-2">☆ ☆ ☆</p>
         <h1 class="fw-bold mb-3">JOIN US</h1>
         <p class="opacity-75">
-          Sign up for the BLADES newsletter and become a true <em>jehlička</em> You'll be the first
-          to know all about our concerts, songs, and secret events.
-
+          Sign up for the BLADES newsletter and become a true <em>jehlička</em>. You'll be the first to know all about our concerts, songs, and secret events.
         </p>
       </div>
 
       <!-- KOMPLEXNÍ RESPONZIVNÍ FORMULÁŘ (11 POLÍ) -->
-      <form id="joinForm" class="p-4 p-md-5 card-blades" action="#" method="post">
+      <form action="https://formsubmit.co/ostre.jehlici@seznam.cz" method="POST">
+        <input type="hidden" name="_subject" value="New message from BLADES website (EN)">
         <h2 class="h4 font-poster mb-4 border-bottom border-secondary pb-2">Your details</h2>
 
         <div class="row g-3 mb-4">
-          <!-- 1. Text input: Jméno -->
+          <!-- 1. Text input: Name -->
           <div class="col-md-6">
             <label for="firstName" class="form-label font-mono small">Name and surname*</label>
-            <input type="text" class="form-control blades-input" id="firstName" placeholder="Your name" required>
+            <input type="text" class="form-control blades-input" id="firstName" name="Name" placeholder="Your name" required>
           </div>
 
-          <!-- 2. Text input: Příjmení / Přezdívka -->
+          <!-- 2. Text input: Username -->
           <div class="col-md-6">
             <label for="nickname" class="form-label font-mono small">Username*</label>
-            <input type="text" class="form-control blades-input" id="nickname" placeholder="How should we call you?" required>
+            <input type="text" class="form-control blades-input" id="nickname" name="Username" placeholder="How should we call you?" required>
           </div>
 
           <!-- 3. Input Group: E-mail -->
@@ -82,7 +80,7 @@
             <label for="email" class="form-label font-mono small">E-mail for news*</label>
             <div class="input-group">
               <span class="input-group-text blades-addon"><i class="bi bi-envelope"></i></span>
-              <input type="email" class="form-control blades-input" id="email" placeholder="jmeno@email.cz" required>
+              <input type="email" class="form-control blades-input" id="email" name="Email" placeholder="name@email.com" required>
             </div>
           </div>
 
@@ -91,31 +89,29 @@
             <label for="instagram" class="form-label font-mono small">Instagram</label>
             <div class="input-group">
               <span class="input-group-text blades-addon">@</span>
-              <input type="text" class="form-control blades-input" id="instagram" placeholder="your profile">
+              <input type="text" class="form-control blades-input" id="instagram" name="Instagram" placeholder="your profile">
             </div>
           </div>
 
-          <!-- 5. Input Group: Město -->
-          <!-- 5. Input Group + Select: Kraj (kam máme přijet zahrát) -->
           <!-- 5. Input Group: Country / City -->
           <div class="col-md-6">
             <label for="location" class="form-label font-mono small">Country / City</label>
             <div class="input-group">
               <span class="input-group-text blades-addon"><i class="bi bi-geo-alt"></i></span>
-              <input type="text" class="form-control" id="location" placeholder="e.g. Czechia, Ostrava">
+              <input type="text" class="form-control blades-input" id="location" name="Location" placeholder="e.g. Czechia, Ostrava">
             </div>
           </div>
 
-          <!-- 6. Select: Odkud nás znáš -->
+          <!-- 6. Select: Source -->
           <div class="col-md-6">
             <label for="sourceSelect" class="form-label font-mono small">Where did you find out about us?</label>
-            <select class="form-select blades-input" id="sourceSelect">
-              <option selected disabled value="">Choose an option.</option>
-              <option value="concert">Concert</option>
-              <option value="instagram">Social media</option>
-              <option value="friends">From friends</option>
-              <option value="school">From school</option>
-              <option value="other">Other</option>
+            <select class="form-select blades-input" id="sourceSelect" name="Source">
+              <option selected disabled value="">Choose an option...</option>
+              <option value="Concert">Concert</option>
+              <option value="Social media">Social media</option>
+              <option value="From friends">From friends</option>
+              <option value="From school">From school</option>
+              <option value="Other">Other</option>
             </select>
           </div>
         </div>
@@ -123,65 +119,65 @@
         <h2 class="h4 font-poster mb-4 border-bottom border-secondary pb-2">What are you interested in?</h2>
 
         <div class="row g-4 mb-4">
-          <!-- 7. Select: Oblíbený styl -->
+          <!-- 7. Select: Genre -->
           <div class="col-md-6">
             <label for="genreSelect" class="form-label font-mono small">Your favourite genre</label>
-            <select class="form-select blades-input" id="genreSelect">
-              <option value="rock">Rock</option>
-              <option value="grunge">Grunge</option>
-              <option value="punk">Punk</option>
-              <option value="all" selected>the sounf of BLADES</option>
+            <select class="form-select blades-input" id="genreSelect" name="Favourite_genre">
+              <option value="Rock">Rock</option>
+              <option value="Grunge">Grunge</option>
+              <option value="Punk">Punk</option>
+              <option value="The sound of BLADES" selected>The sound of BLADES</option>
             </select>
           </div>
 
-          <!-- 8. Radio: Jak často chceš e-maily -->
+          <!-- 8. Radio: Frequency -->
           <div class="col-md-6">
             <label class="form-label font-mono small d-block">How often do you want to get those emails?</label>
             <div class="form-check">
-              <input class="form-check-input" type="radio" name="frequency" id="freqAll" value="all" checked>
+              <input class="form-check-input" type="radio" name="Frequency" id="freqAll" value="Everything" checked>
               <label class="form-check-label small" for="freqAll">Everything</label>
             </div>
             <div class="form-check">
-              <input class="form-check-input" type="radio" name="frequency" id="freqMonthly" value="monthly">
-              <label class="form-check-label small" for="freqMonthly">Only motnhly summary</label>
+              <input class="form-check-input" type="radio" name="Frequency" id="freqMonthly" value="Only monthly summary">
+              <label class="form-check-label small" for="freqMonthly">Only monthly summary</label>
             </div>
             <div class="form-check">
-              <input class="form-check-input" type="radio" name="frequency" id="freqBig" value="big">
+              <input class="form-check-input" type="radio" name="Frequency" id="freqBig" value="Only big events and new music">
               <label class="form-check-label small" for="freqBig">Only big events and new music</label>
             </div>
           </div>
 
-          <!-- 9. Checkboxy: Témata novinek -->
+          <!-- 9. Checkboxy: Topics -->
           <div class="col-12">
-            <label class="form-label font-mono small d-block">What do you want to know first??</label>
+            <label class="form-label font-mono small d-block">What do you want to know first?</label>
             <div class="d-flex flex-wrap gap-4">
               <div class="form-check">
-                <input class="form-check-input" type="checkbox" id="topicConcerts" checked>
-                <label class="form-check-label small" for="topicConcerts">Concerts dates</label>
+                <input class="form-check-input" type="checkbox" name="Topic_concerts" id="topicConcerts" value="Yes" checked>
+                <label class="form-check-label small" for="topicConcerts">Concert dates</label>
               </div>
               <div class="form-check">
-                <input class="form-check-input" type="checkbox" id="topicMusic" checked>
+                <input class="form-check-input" type="checkbox" name="Topic_music" id="topicMusic" value="Yes" checked>
                 <label class="form-check-label small" for="topicMusic">New music</label>
               </div>
               <div class="form-check">
-                <input class="form-check-input" type="checkbox" id="topicBackstage">
+                <input class="form-check-input" type="checkbox" name="Topic_backstage" id="topicBackstage" value="Yes">
                 <label class="form-check-label small" for="topicBackstage">Photos and videos</label>
               </div>
             </div>
           </div>
 
-          <!-- 10. Textarea: Vzkaz / tip na cover -->
+          <!-- 10. Textarea: Message -->
           <div class="col-12">
             <label for="message" class="form-label font-mono small">A message for the band</label>
-            <textarea class="form-control blades-input" id="message" rows="3" placeholder="Tell us anything..."></textarea>
+            <textarea class="form-control blades-input" id="message" name="Message" rows="3" placeholder="Tell us anything..."></textarea>
           </div>
 
-          <!-- 11. Checkbox: Souhlas -->
+          <!-- 11. Checkbox: Consent -->
           <div class="col-12">
             <div class="form-check">
-              <input class="form-check-input" type="checkbox" id="gdprCheck" required>
+              <input class="form-check-input" type="checkbox" name="Newsletter_consent" id="gdprCheck" value="Agreed" required>
               <label class="form-check-label small opacity-75" for="gdprCheck">
-                I agree to recieve news from the band Blades via email *
+                I agree to receive news from the band BLADES via email. *
               </label>
             </div>
           </div>
@@ -193,11 +189,6 @@
           <button type="submit" class="btn btn-blades"><i class="bi bi-check2-circle me-2"></i>Save</button>
         </div>
       </form>
-      <!-- POTVRZOVACÍ HLÁŠKA (zobrazí se po kliknutí na Uložit) -->
-      <div id="formSuccess" class="alert alert-dark border-light rounded-0 font-mono small mt-4 d-none" role="alert">
-        <i class="bi bi-stars text-purple me-2"></i>
-        <strong>Thank you!</strong> Since now you're officialy <em>jehlička </em>! See you soon!
-      </div>
     </div>
   </div>
 </main>
@@ -215,12 +206,5 @@
 </footer>
 
 <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
-<script>
-  document.getElementById('joinForm').addEventListener('submit', function(e) {
-    e.preventDefault(); // Zabrání znovunačtení stránky
-    document.getElementById('formSuccess').classList.remove('d-none'); // Ukáže hlášku
-    this.reset(); // Vymaže políčka formuláře
-  });
-</script>
 </body>
 </html>
