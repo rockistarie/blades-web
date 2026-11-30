@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BLADES | Hudba</title>
+
+  <link href="../bootstrap/css/bootstrap.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Inter:wght@300;400;600&family=Space+Mono:wght@400;700&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+  <link href="../css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <nav class="navbar navbar-expand-md navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="./index.html">BLADES</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Přepnout navigaci">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarCollapse">
+        <ul class="navbar-nav ms-auto mb-2 mb-md-0 gap-md-2">
+          <li class="nav-item"><a class="nav-link" href="./index.html"><i class="bi bi-house-door me-1"></i>Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="./about.html"><i class="bi bi-people me-1"></i>About</a></li>
+          <li class="nav-item"><a class="nav-link" href="./concerts.html"><i class="bi bi-calendar-event me-1"></i>Concerts</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="./music.html"><i class="bi bi-vinyl me-1"></i>Music</a></li>
+          <li class="nav-item"><a class="nav-link" href="./gallery.html"><i class="bi bi-camera me-1"></i>Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="./booking.html"><i class="bi bi-stars me-1"></i>Join Us</a></li>
+          <li class="nav-item ms-md-2">
+            <a class="nav-link font-mono text-purple fw-bold" href="../music.html">CZ</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main class="container py-5">
+  <!-- BREADCRUMB NAVIGACE -->
+  <nav aria-label="breadcrumb" class="mb-4">
+    <ol class="breadcrumb font-mono small">
+      <li class="breadcrumb-item"><a href="./index.html" class="text-purple text-decoration-none">Home</a></li>
+      <li class="breadcrumb-item active text-light" aria-current="page">Music</li>
+    </ol>
+  </nav>
+
+  <div class="text-center mb-5">
+    <p class="footer-stars mb-2">☆ ☆ ☆</p>
+    <h1 class="fw-bold mb-3">MUSIC</h1>
+    <p class="opacity-75 col-lg-8 mx-auto">
+      Listen to our music.
+    </p>
+  </div>
+
+  <!-- CHYSTANÉ ALBUM (HLAVNÍ BLOK) -->
+  <div class="card-blades p-4 p-md-5 mb-5">
+    <div class="row align-items-center g-4">
+      <div class="col-md-5">
+        <img src="../img/blades2.jpg" class="img-fluid border border-secondary w-100" style="object-fit: cover; height: 300px;" alt="Chystané album BLADES">
+      </div>
+      <div class="col-md-7">
+        <span class="badge bg-dark border border-light rounded-0 font-mono mb-2">Inprogress</span>
+        <h2 class="h3 font-poster mb-2">VESPERA</h2>
+        <p class="font-mono small text-purple mb-3">Rock / Grunge / Punk &bull; 2026</p>
+        <p class="opacity-75 mb-4">
+          We are working on our own music.
+        </p>
+        <div class="d-flex flex-wrap gap-2">
+          <button type="button" class="btn btn-blades" data-bs-toggle="modal" data-bs-target="#tracklistModal">
+            <i class="bi bi-list-ul me-2"></i>View tracklist
+          </button>
+          <a href="./booking.html" class="btn btn-outline-blades">
+            <i class="bi bi-bell me-2"></i>I want to know about the release
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- UKÁZKY A COVERY (RŮZNÉ STYLY TLAČÍTEK A IKON) -->
+  <h2 class="h4 font-poster mb-4 border-bottom border-secondary pb-2">Covers and reels</h2>
+  <div class="row row-cols-1 row-cols-md-2 g-4">
+    <div class="col">
+      <div class="card card-blades h-100 p-4">
+        <div class="d-flex justify-content-between align-items-start mb-2">
+          <h3 class="h5 font-poster mb-0">Silver Spring</h3>
+          <span class="badge bg-dark border border-secondary rounded-0 font-mono">REELS</span>
+        </div>
+        <p class="font-mono small text-purple mb-3">COVER</p>
+        <p class="small opacity-75 flex-grow-1">
+          One of our sessions took place out in the wild life, so we recorded a short cover o Silver Spring.
+          More on our instagram.
+
+        </p>
+        <div class="mt-3 d-flex flex-wrap gap-2">
+          <a href="https://instagram.com/ostre.jehlici" target="_blank" class="btn btn-sm btn-blades">
+            <i class="bi bi-instagram me-1"></i>Se it on IG
+          </a>
+          <a href="./concerts.html" class="btn btn-sm btn-outline-blades">
+            <i class="bi bi-calendar-event me-1"></i>See BLADES live
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card card-blades h-100 p-4">
+        <div class="d-flex justify-content-between align-items-start mb-2">
+          <h3 class="h5 font-poster mb-0">Music in progress</h3>
+          <span class="badge bg-dark border border-secondary rounded-0 font-mono">BRZY</span>
+        </div>
+        <p class="font-mono small text-purple mb-3">Nové věci přímo ze zkušebny</p>
+        <p class="small opacity-75 flex-grow-1">
+          We are currently working on our own music. Follow us on instagram and join us through
+          our newsletter to get all the information.
+        </p>
+        <div class="mt-3 d-flex flex-wrap gap-2">
+          <a href="./booking.html" class="btn btn-sm btn-outline-light rounded-0 font-mono">
+            <i class="bi bi-stars me-1"></i>I want to be the first to know
+          </a>
+          <a href="https://instagram.com/ostre.jehlici" target="_blank" class="btn btn-sm btn-outline-blades">
+            <i class="bi bi-instagram me-1"></i>Follow us on IG
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- MODAL: TRACKLIST ALBA -->
+<div class="modal fade" id="tracklistModal" tabindex="-1" aria-labelledby="tracklistModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title font-poster" id="tracklistModalLabel"><i class="bi bi-vinyl me-2 text-purple"></i>Tracklist</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Zavřít"></button>
+      </div>
+      <div class="modal-body">
+        <p class="small opacity-75">VESPERA:</p>
+        <ol class="font-mono small">
+          <li class="mb-2">Fallen angels</li>
+          <li class="mb-2">Fool's diary</li>
+          <li class="mb-2">I just want to disappear</li>
+          <li class="mb-2">Vespera</li>
+          <li class="mb-2">In the rain</li>
+          <li class="mb-2">Rip my heart out</li>
+        </ol>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline-blades btn-sm" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="py-4 mt-5">
+  <div class="container text-center">
+    <div class="footer-stars mb-2">☆ ☆ ☆</div>
+    <p class="font-mono mb-2">
+      <a href="https://instagram.com/ostre.jehlici" target="_blank" class="text-decoration-none text-light">
+        <i class="bi bi-instagram me-2 text-purple"></i>@ostre.jehlici
+      </a>
+    </p>
+    <p class="small opacity-50 mb-0">&copy; 2026 BLADES &bull; Ostrava</p>
+  </div>
+</footer>
+
+<script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

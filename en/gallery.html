@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BLADES | Galerie</title>
+
+  <link href="../bootstrap/css/bootstrap.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Inter:wght@300;400;600&family=Space+Mono:wght@400;700&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+  <link href="../css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <nav class="navbar navbar-expand-md navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="./index.html">BLADES</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Přepnout navigaci">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarCollapse">
+        <ul class="navbar-nav ms-auto mb-2 mb-md-0 gap-md-2">
+          <li class="nav-item"><a class="nav-link" href="./index.html"><i class="bi bi-house-door me-1"></i>Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="./about.html"><i class="bi bi-people me-1"></i>About</a></li>
+          <li class="nav-item"><a class="nav-link" href="./concerts.html"><i class="bi bi-calendar-event me-1"></i>Concerts</a></li>
+          <li class="nav-item"><a class="nav-link" href="./music.html"><i class="bi bi-vinyl me-1"></i>Music</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="./gallery.html"><i class="bi bi-camera me-1"></i>Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="./booking.html"><i class="bi bi-stars me-1"></i>Join Us</a></li>
+          <li class="nav-item ms-md-2">
+            <a class="nav-link font-mono text-purple fw-bold" href="../gallery.html">CZ</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main class="container py-5">
+  <!-- BREADCRUMB NAVIGACE -->
+  <nav aria-label="breadcrumb" class="mb-4">
+    <ol class="breadcrumb font-mono small">
+      <li class="breadcrumb-item"><a href="./index.html" class="text-purple text-decoration-none">Home</a></li>
+      <li class="breadcrumb-item active text-light" aria-current="page">Gallery</li>
+    </ol>
+  </nav>
+
+  <div class="text-center mb-5">
+    <p class="footer-stars mb-2">☆ ☆ ☆</p>
+    <h1 class="fw-bold mb-3">GALLERY</h1>
+    <p class="opacity-75 col-lg-8 mx-auto">
+      Athmosphere from concerts, rehersals and moments from backstage.
+    </p>
+  </div>
+
+  <!-- ROZBITÁ RESPONZIVNÍ MŘÍŽKA (GENERUJE SE ZE SEZNAMU NÍŽE) -->
+  <div id="galleryGrid" class="row g-3"></div>
+</main>
+
+<!-- LIGHTBOX MODAL S LISTOVÁNÍM -->
+<div class="modal fade" id="photoModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <h5 class="modal-title font-poster mb-0" id="photoModalTitle">BLADES</h5>
+          <small class="font-mono text-purple" id="photoModalCounter"></small>
+        </div>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Zavřít"></button>
+      </div>
+      <div class="modal-body p-0 text-center bg-black position-relative">
+        <img id="photoModalImg" src="" class="img-fluid" style="max-height: 72vh;" alt="Zvětšená fotka">
+      </div>
+      <div class="modal-footer justify-content-between">
+        <button type="button" class="btn btn-outline-blades btn-sm" onclick="changePhoto(-1)">
+          <i class="bi bi-chevron-left me-1"></i>NEXT
+        </button>
+        <button type="button" class="btn btn-outline-blades btn-sm" onclick="changePhoto(1)">
+          BEFORE<i class="bi bi-chevron-right ms-1"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="py-4 mt-5">
+  <div class="container text-center">
+    <div class="footer-stars mb-2">☆ ☆ ☆</div>
+    <p class="font-mono mb-2">
+      <a href="https://instagram.com/ostre.jehlici" target="_blank" class="text-decoration-none text-light">
+        <i class="bi bi-instagram me-2 text-purple"></i>@ostre.jehlici
+      </a>
+    </p>
+    <p class="small opacity-50 mb-0">&copy; 2026 BLADES &bull; Ostrava</p>
+  </div>
+</footer>
+
+<script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+<script>
+  // SEZNAM FOTEK: Stačí přepsat popisky nebo přidat další řádky
+  // wide: true = fotka se na počítači roztáhne přes 2 sloupce
+  const photos = [
+    { src: '../img/blades1.jpg', title: 'NOX • 6. 12. 2025', wide: true },
+    { src: '../img/blades2.jpg', title: 'Hudební bazar • 30.6.2026' },
+    { src: '../img/blades3.jpg', title: 'Behind the scenes 1' },
+    { src: '../img/blades4.jpg', title: 'Behind the scenes 2' },
+    { src: '../img/blades5.jpg', title: 'Behind the scenes 3' },
+    { src: '../img/blades7.jpg', title: 'Ball • 27.2.2026' },
+    { src: '../img/blades11.jpg', title: 'Hudební bazar • 30.6.2026' },
+    { src: '../img/blades14.jpg', title: 'Hudební bazar • 30.6.2026' },
+    { src: '../img/blades13.jpg', title: 'NOX • 6.12.2025' },
+
+    { src: '../img/blades8.jpg', title: 'Hudební bazar • 30.6 2026', wide: true }
+  ];
+
+  const grid = document.getElementById('galleryGrid');
+  let currentIndex = 0;
+  let modalInstance = null;
+
+  // Vykreslení mřížky
+  photos.forEach((photo, index) => {
+    const colClass = photo.wide ? 'col-12 col-md-8' : 'col-12 col-sm-6 col-md-4';
+    grid.innerHTML += `
+      <div class="${colClass}">
+        <div class="gallery-item" onclick="openPhoto(${index})">
+          <img src="${photo.src}" alt="${photo.title}" loading="lazy">
+          <div class="gallery-caption">
+            <i class="bi bi-stars text-purple me-1"></i>${photo.title}
+          </div>
+        </div>
+      </div>`;
+  });
+
+  function updateModal() {
+    const photo = photos[currentIndex];
+    document.getElementById('photoModalImg').src = photo.src;
+    document.getElementById('photoModalTitle').textContent = photo.title;
+    document.getElementById('photoModalCounter').textContent = `${currentIndex + 1} / ${photos.length}`;
+  }
+
+  function openPhoto(index) {
+    currentIndex = index;
+    updateModal();
+    if (!modalInstance) {
+      modalInstance = new bootstrap.Modal(document.getElementById('photoModal'));
+    }
+    modalInstance.show();
+  }
+
+  function changePhoto(step) {
+    currentIndex = (currentIndex + step + photos.length) % photos.length;
+    updateModal();
+  }
+
+  // Ovládání šipkami na klávesnici, když je modal otevřený
+  document.addEventListener('keydown', (e) => {
+    const modalEl = document.getElementById('photoModal');
+    if (modalEl.classList.contains('show')) {
+      if (e.key === 'ArrowRight') changePhoto(1);
+      if (e.key === 'ArrowLeft') changePhoto(-1);
+    }
+  });
+</script>
+</body>
+</html>
