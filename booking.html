@@ -58,20 +58,21 @@
       </div>
 
       <!-- KOMPLEXNÍ RESPONZIVNÍ FORMULÁŘ (11 POLÍ) -->
-      <form id="joinForm" class="p-4 p-md-5 card-blades" action="#" method="post">
+      <form action="https://formsubmit.co/ostre.jehlici@seznam.cz" method="POST">
+        <input type="hidden" name="_subject" value="Nová zpráva z webu BLADES (CZ)">
         <h2 class="h4 font-poster mb-4 border-bottom border-secondary pb-2">Vaše údaje</h2>
 
         <div class="row g-3 mb-4">
           <!-- 1. Text input: Jméno -->
           <div class="col-md-6">
             <label for="firstName" class="form-label font-mono small">Jméno a příjmení*</label>
-            <input type="text" class="form-control blades-input" id="firstName" placeholder="Tvé jméno" required>
+            <input type="text" class="form-control blades-input" id="firstName" name="Jmeno_a_prijmeni" placeholder="Tvé jméno" required>
           </div>
 
           <!-- 2. Text input: Příjmení / Přezdívka -->
           <div class="col-md-6">
             <label for="nickname" class="form-label font-mono small">Uživatelské jméno*</label>
-            <input type="text" class="form-control blades-input" id="nickname" placeholder="Jak vám máme říkat?" required>
+            <input type="text" class="form-control blades-input" id="nickname" name="Uzivatelske_jmeno" placeholder="Jak vám máme říkat?" required>
           </div>
 
           <!-- 3. Input Group: E-mail -->
@@ -79,7 +80,7 @@
             <label for="email" class="form-label font-mono small">E-mail pro novinky *</label>
             <div class="input-group">
               <span class="input-group-text blades-addon"><i class="bi bi-envelope"></i></span>
-              <input type="email" class="form-control blades-input" id="email" placeholder="jmeno@email.cz" required>
+              <input type="email" class="form-control blades-input" id="email" name="Email" placeholder="jmeno@email.cz" required>
             </div>
           </div>
 
@@ -88,33 +89,32 @@
             <label for="instagram" class="form-label font-mono small">Instagram (volitelné)</label>
             <div class="input-group">
               <span class="input-group-text blades-addon">@</span>
-              <input type="text" class="form-control blades-input" id="instagram" placeholder="váš profil">
+              <input type="text" class="form-control blades-input" id="instagram" name="Instagram" placeholder="váš profil">
             </div>
           </div>
 
-          <!-- 5. Input Group: Město -->
-          <!-- 5. Input Group + Select: Kraj (kam máme přijet zahrát) -->
+          <!-- 5. Input Group + Select: Kraj -->
           <div class="col-md-6">
             <label for="regionSelect" class="form-label font-mono small">Kraj</label>
             <div class="input-group">
               <span class="input-group-text blades-addon"><i class="bi bi-geo-alt"></i></span>
-              <select class="form-select blades-input" id="regionSelect">
+              <select class="form-select blades-input" id="regionSelect" name="Kraj">
                 <option selected disabled value="">Vyberte kraj...</option>
-                <option value="moravskoslezsky">Moravskoslezský kraj</option>
-                <option value="praha">Hlavní město Praha</option>
-                <option value="stredocesky">Středočeský kraj</option>
-                <option value="jihocesky">Jihočeský kraj</option>
-                <option value="plzensky">Plzeňský kraj</option>
-                <option value="karlovarsky">Karlovarský kraj</option>
-                <option value="ustecky">Ústecký kraj</option>
-                <option value="liberecky">Liberecký kraj</option>
-                <option value="kralovehradecky">Královéhradecký kraj</option>
-                <option value="pardubicky">Pardubický kraj</option>
-                <option value="vysocina">Kraj Vysočina</option>
-                <option value="jihomoravsky">Jihomoravský kraj</option>
-                <option value="olomoucky">Olomoucký kraj</option>
-                <option value="zlinsky">Zlínský kraj</option>
-                <option value="jine">Jiné (zahraničí / jiné místo)</option>
+                <option value="Moravskoslezský kraj">Moravskoslezský kraj</option>
+                <option value="Hlavní město Praha">Hlavní město Praha</option>
+                <option value="Středočeský kraj">Středočeský kraj</option>
+                <option value="Jihočeský kraj">Jihočeský kraj</option>
+                <option value="Plzeňský kraj">Plzeňský kraj</option>
+                <option value="Karlovarský kraj">Karlovarský kraj</option>
+                <option value="Ústecký kraj">Ústecký kraj</option>
+                <option value="Liberecký kraj">Liberecký kraj</option>
+                <option value="Královéhradecký kraj">Královéhradecký kraj</option>
+                <option value="Pardubický kraj">Pardubický kraj</option>
+                <option value="Kraj Vysočina">Kraj Vysočina</option>
+                <option value="Jihomoravský kraj">Jihomoravský kraj</option>
+                <option value="Olomoucký kraj">Olomoucký kraj</option>
+                <option value="Zlínský kraj">Zlínský kraj</option>
+                <option value="Jiné (zahraničí / jiné místo)">Jiné (zahraničí / jiné místo)</option>
               </select>
             </div>
           </div>
@@ -122,13 +122,13 @@
           <!-- 6. Select: Odkud nás znáš -->
           <div class="col-md-6">
             <label for="sourceSelect" class="form-label font-mono small">Odkud znáte BLADES?</label>
-            <select class="form-select blades-input" id="sourceSelect">
+            <select class="form-select blades-input" id="sourceSelect" name="Odkud_nas_zna">
               <option selected disabled value="">Vyberte možnost...</option>
-              <option value="concert">Z koncertu</option>
-              <option value="instagram">Z Instagramu/Tiktoku</option>
-              <option value="friends">Od kamarádů</option>
-              <option value="school">Ze školy</option>
-              <option value="other">Jiné</option>
+              <option value="Z koncertu">Z koncertu</option>
+              <option value="Z Instagramu/TikToku">Z Instagramu/TikToku</option>
+              <option value="Od kamarádů">Od kamarádů</option>
+              <option value="Ze školy">Ze školy</option>
+              <option value="Jiné">Jiné</option>
             </select>
           </div>
         </div>
@@ -139,11 +139,11 @@
           <!-- 7. Select: Oblíbený styl -->
           <div class="col-md-6">
             <label for="genreSelect" class="form-label font-mono small">Váš nejoblíbenější žánr</label>
-            <select class="form-select blades-input" id="genreSelect">
-              <option value="rock">Rock</option>
-              <option value="grunge">Grunge</option>
-              <option value="punk">Punk</option>
-              <option value="all" selected>BLADES</option>
+            <select class="form-select blades-input" id="genreSelect" name="Oblibeny_zanr">
+              <option value="Rock">Rock</option>
+              <option value="Grunge">Grunge</option>
+              <option value="Punk">Punk</option>
+              <option value="BLADES" selected>BLADES</option>
             </select>
           </div>
 
@@ -151,15 +151,15 @@
           <div class="col-md-6">
             <label class="form-label font-mono small d-block">Jak často chcete dostávat e-maily?</label>
             <div class="form-check">
-              <input class="form-check-input" type="radio" name="frequency" id="freqAll" value="all" checked>
+              <input class="form-check-input" type="radio" name="Frekvence_emailu" id="freqAll" value="Všechny novinky a koncerty" checked>
               <label class="form-check-label small" for="freqAll">Všechny novinky a koncerty</label>
             </div>
             <div class="form-check">
-              <input class="form-check-input" type="radio" name="frequency" id="freqMonthly" value="monthly">
+              <input class="form-check-input" type="radio" name="Frekvence_emailu" id="freqMonthly" value="Jen měsíční souhrn">
               <label class="form-check-label small" for="freqMonthly">Jen měsíční souhrn</label>
             </div>
             <div class="form-check">
-              <input class="form-check-input" type="radio" name="frequency" id="freqBig" value="big">
+              <input class="form-check-input" type="radio" name="Frekvence_emailu" id="freqBig" value="Pouze velké koncerty a nová alba">
               <label class="form-check-label small" for="freqBig">Pouze velké koncerty a nová alba</label>
             </div>
           </div>
@@ -169,15 +169,15 @@
             <label class="form-label font-mono small d-block">O čem chcete vědět jako první?</label>
             <div class="d-flex flex-wrap gap-4">
               <div class="form-check">
-                <input class="form-check-input" type="checkbox" id="topicConcerts" checked>
+                <input class="form-check-input" type="checkbox" name="Tema_koncerty" id="topicConcerts" value="Ano" checked>
                 <label class="form-check-label small" for="topicConcerts">Termíny koncertů</label>
               </div>
               <div class="form-check">
-                <input class="form-check-input" type="checkbox" id="topicMusic" checked>
+                <input class="form-check-input" type="checkbox" name="Tema_hudba" id="topicMusic" value="Ano" checked>
                 <label class="form-check-label small" for="topicMusic">Nová hudba</label>
               </div>
               <div class="form-check">
-                <input class="form-check-input" type="checkbox" id="topicBackstage">
+                <input class="form-check-input" type="checkbox" name="Tema_fotky_videa" id="topicBackstage" value="Ano">
                 <label class="form-check-label small" for="topicBackstage">Fotky a videa</label>
               </div>
             </div>
@@ -186,13 +186,13 @@
           <!-- 10. Textarea: Vzkaz / tip na cover -->
           <div class="col-12">
             <label for="message" class="form-label font-mono small">Vzkaz kapele</label>
-            <textarea class="form-control blades-input" id="message" rows="3" placeholder="Napiš nám cokoliv..."></textarea>
+            <textarea class="form-control blades-input" id="message" name="Vzkaz" rows="3" placeholder="Napiš nám cokoliv..."></textarea>
           </div>
 
           <!-- 11. Checkbox: Souhlas -->
           <div class="col-12">
             <div class="form-check">
-              <input class="form-check-input" type="checkbox" id="gdprCheck" required>
+              <input class="form-check-input" type="checkbox" name="Souhlas_newsletter" id="gdprCheck" value="Souhlasím" required>
               <label class="form-check-label small opacity-75" for="gdprCheck">
                 Souhlasím se zasíláním novinek od kapely BLADES na můj e-mail. *
               </label>
@@ -206,11 +206,6 @@
           <button type="submit" class="btn btn-blades"><i class="bi bi-check2-circle me-2"></i>Uložit</button>
         </div>
       </form>
-      <!-- POTVRZOVACÍ HLÁŠKA (zobrazí se po kliknutí na Uložit) -->
-      <div id="formSuccess" class="alert alert-dark border-light rounded-0 font-mono small mt-4 d-none" role="alert">
-        <i class="bi bi-stars text-purple me-2"></i>
-        <strong>Děkujeme!</strong> Nyní jste oficialně jehličkou! Brzy se ozveme!
-      </div>
     </div>
   </div>
 </main>
@@ -228,12 +223,5 @@
 </footer>
 
 <script src="./bootstrap/js/bootstrap.bundle.min.js"></script>
-<script>
-  document.getElementById('joinForm').addEventListener('submit', function(e) {
-    e.preventDefault(); // Zabrání znovunačtení stránky
-    document.getElementById('formSuccess').classList.remove('d-none'); // Ukáže hlášku
-    this.reset(); // Vymaže políčka formuláře
-  });
-</script>
 </body>
 </html>
