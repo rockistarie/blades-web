@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -23,13 +23,13 @@
   <nav class="navbar navbar-expand-md navbar-dark fixed-top">
     <div class="container">
       <a class="navbar-brand" href="./index.html">BLADES</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Přepnout navigaci">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navbarCollapse">
         <ul class="navbar-nav ms-auto mb-2 mb-md-0 gap-md-2">
           <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="./index.html"><i class="bi bi-house-door me-1"></i>Domů</a>
+            <a class="nav-link active" aria-current="page" href="./index.html"><i class="bi bi-house-door me-1"></i>Home</a>
           </li>
           <li class="nav-item">
             <a class="nav-link" href="./about.html"><i class="bi bi-people me-1"></i>About</a>
@@ -65,7 +65,6 @@
     </div>
     <div class="carousel-inner">
       <div class="carousel-item active">
-        <!-- Až budeš mít fotku ve složce img, přepiš src na "../img/carousel1.jpg" -->
         <img src="../img/blades1.jpg" class="d-block w-100" alt="BLADES Live">
         <div class="carousel-caption">
           <p class="font-mono text-uppercase mb-1">☆ ☆ ☆</p>
@@ -75,8 +74,7 @@
         </div>
       </div>
       <div class="carousel-item">
-        <!-- Až budeš mít fotku ve složce img, přepiš src na "../img/carousel2.jpg" -->
-        <img src="../img/blades2.jpg" class="d-block w-100" alt="Nové album BLADES">
+        <img src="../img/blades2.jpg" class="d-block w-100" alt="New album BLADES">
         <div class="carousel-caption">
           <p class="font-mono text-uppercase mb-1">New album</p>
           <h2>VESPERA</h2>
@@ -90,15 +88,14 @@
           <p class="font-mono text-uppercase mb-1">☆ jehličky and news ☆</p>
           <h2>JOIN US</h2>
           <p class="lead d-none d-sm-block">Join us and be the first to know
-            about new concerts, music and events.</p>
+            about new concerts, music, and events.</p>
           <a href="./booking.html" class="btn btn-blades mt-2"><i class="bi bi-stars me-2"></i>I want to be <em>jehlička</em></a>
         </div>
-      </div>
       </div>
     </div>
     <button class="carousel-control-prev" type="button" data-bs-target="#bladesCarousel" data-bs-slide="prev">
       <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-      <span class="visually-hidden">Before</span>
+      <span class="visually-hidden">Previous</span>
     </button>
     <button class="carousel-control-next" type="button" data-bs-target="#bladesCarousel" data-bs-slide="next">
       <span class="carousel-control-next-icon" aria-hidden="true"></span>
@@ -113,7 +110,7 @@
         <p class="footer-stars mb-2">☆ ☆ ☆</p>
         <h2 class="h1 fw-bold mb-3">Who are BLADES?</h2>
         <p class="fs-5 opacity-75 mb-4">
-          We are rock band from the Czech republic, We love music and creativity.
+          We are a rock band from the Czech Republic. We love music and creativity.
         </p>
         <a href="./about.html" class="btn btn-outline-blades">Get to know us better <i class="bi bi-arrow-right ms-1"></i></a>
       </div>
@@ -126,8 +123,8 @@
       <div class="row align-items-center text-center text-md-start gy-3">
         <div class="col-md-7">
           <span class="badge bg-dark text-light border border-light rounded-0 font-mono mb-2">BLADES</span>
-          <h2 class="h3 fw-bold mb-1 font-poster">18. 11. 2026 &bull; 19:00 &mdash; FRÝDEK-MÍSTEK</h2>
-          <p class="font-mono mb-0"><i class="bi bi-geo-alt-fill me-1 text-purple"></i>Ostrava</p>
+          <h2 class="h3 fw-bold mb-1 font-poster">18. 12. 2026 &bull; 19:00 &mdash; FRÝDEK-MÍSTEK</h2>
+          <p class="font-mono mb-0"><i class="bi bi-geo-alt-fill me-1 text-purple"></i>Frýdek-Místek</p>
         </div>
         <div class="col-md-5 text-md-end d-flex flex-column flex-sm-row justify-content-md-end gap-2">
           <button type="button" class="btn btn-outline-blades" data-bs-toggle="modal" data-bs-target="#concertModal">
@@ -149,13 +146,12 @@
     <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
       <div class="col">
         <div class="card card-blades h-100">
-          <img src="../img/blades2.jpg" class="card-img-top" alt="Pódiová světla">
+          <img src="../img/blades2.jpg" class="card-img-top" alt="Stage lights">
           <div class="card-body d-flex flex-column">
             <p class="font-mono small text-purple mb-1">18. 12. 2026</p>
             <h3 class="h5 card-title">BLADES concert - album presentation - VESPERA</h3>
             <p class="card-text small opacity-75 flex-grow-1">
-              We will present our music for the first time in December 2026 already.
-
+              We will present our own music for the first time in December 2026.
             </p>
             <button class="btn btn-sm btn-outline-blades mt-3 align-self-start" data-bs-toggle="modal" data-bs-target="#concertModal">More</button>
           </div>
@@ -164,13 +160,12 @@
 
       <div class="col">
         <div class="card card-blades h-100">
-          <img src="../img/blades3.jpg" class="card-img-top" alt="Kytara ve zkušebně">
+          <img src="../img/blades3.jpg" class="card-img-top" alt="Guitar in the rehearsal room">
           <div class="card-body d-flex flex-column">
             <p class="font-mono small text-purple mb-1">29. 11. 2026</p>
-            <h3 class="h5 card-title">New album : VESPERA</h3>
+            <h3 class="h5 card-title">New album: VESPERA</h3>
             <p class="card-text small opacity-75 flex-grow-1">
-              New album of band BLADES - VESPERA soon.
-
+              The new album by BLADES - VESPERA is coming soon.
             </p>
             <a href="./music.html" class="btn btn-sm btn-outline-blades mt-3 align-self-start">Listen to our music</a>
           </div>
@@ -179,12 +174,12 @@
 
       <div class="col">
         <div class="card card-blades h-100">
-          <img src="../img/blades1.jpg" class="card-img-top" alt="Zkušebna a aparatura">
+          <img src="../img/blades1.jpg" class="card-img-top" alt="Rehearsal room and gear">
           <div class="card-body d-flex flex-column">
             <p class="font-mono small text-purple mb-1">18. 11. 2025</p>
-            <h3 class="h5 card-title">Concert BLADES - Den Studentsva</h3>
+            <h3 class="h5 card-title">BLADES Concert - Den Studentstva</h3>
             <p class="card-text small opacity-75 flex-grow-1">
-              Thanks to everybody, who got to see us.
+              Thanks to everybody who came to see us.
             </p>
             <a href="./gallery.html" class="btn btn-sm btn-blades mt-3 align-self-start">Gallery</a>
           </div>
@@ -199,15 +194,15 @@
   <div class="modal-dialog modal-dialog-centered">
     <div class="modal-content">
       <div class="modal-header">
-        <h5 class="modal-title font-poster" id="concertModalLabel"><i class="bi bi-music-note-beamed me-2 text-purple"></i>BLADES: Start of the Summer</h5>
-        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Zavřít"></button>
+        <h5 class="modal-title font-poster" id="concertModalLabel"><i class="bi bi-music-note-beamed me-2 text-purple"></i>BLADES: VESPERA Album Presentation</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
       <div class="modal-body">
         <p class="font-mono text-purple mb-2">18. 12. 2026 | Start 19:00</p>
-        <p><strong>Place:</strong>Frýdek-Místek</p>
+        <p><strong>Place:</strong> Frýdek-Místek</p>
         <p>Come listen to our new music.</p>
         <ul class="list-unstyled small font-mono border-top border-secondary pt-2">
-          <li><i class="bi bi-clock me-2 text-purple"></i>Club is opening: 18:00</li>
+          <li><i class="bi bi-clock me-2 text-purple"></i>Doors open: 18:00</li>
         </ul>
       </div>
       <div class="modal-footer">

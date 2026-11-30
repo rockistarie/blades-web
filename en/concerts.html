@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="cs">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -24,7 +24,7 @@
   <nav class="navbar navbar-expand-md navbar-dark fixed-top">
     <div class="container">
       <a class="navbar-brand" href="./index.html">BLADES</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Přepnout navigaci">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -55,13 +55,13 @@
 
   <div class="text-center mb-5">
     <p class="footer-stars mb-2">☆ ☆ ☆</p>
-    <h1 class="fw-bold mb-3">KONCERTS & ARCHIVES</h1>
+    <h1 class="fw-bold mb-3">CONCERTS &amp; ARCHIVE</h1>
     <p class="opacity-75 col-lg-8 mx-auto">
-      Complete overwiev about planned and performed concerts. In the tab you can search by city, club or a year.
+      Complete overview of planned and past concerts. In the table below, you can search by city, club, or year.
     </p>
   </div>
 
-  <!-- RESPONZIVNÍ DATATABLE (52 ZÁZNAMŮ) -->
+  <!-- RESPONZIVNÍ DATATABLE (50 ZÁZNAMŮ) -->
   <div class="card-blades p-3 p-md-4">
     <div class="table-responsive">
       <table id="concertsTable" class="table table-blades table-striped table-hover align-middle w-100">
@@ -69,7 +69,7 @@
         <tr>
           <th>Date</th>
           <th>City</th>
-          <th>Club/Event</th>
+          <th>Club / Event</th>
           <th>Type</th>
           <th>Status</th>
         </tr>
@@ -101,9 +101,8 @@
 <script src="https://cdn.datatables.net/2.1.8/js/dataTables.bootstrap5.js"></script>
 
 <script>
-  // 52 záznamů (splňuje povinné min. 50 záznamů v DataTable)
+  // 50 záznamů (splňuje povinné min. 50 záznamů v DataTable)
   const concerts = [
-    // Upcoming / tentative
     ["2027-06-25", "Ostrava", "Hudební bazar - Summer Kickoff", "Open-air", "Upcoming"],
     ["2027-01-08", "Ostrava", "BLADES Concert", "Club", "Upcoming"],
     ["2026-12-18", "Frýdek-Místek", "BLADES Concert", "Club", "Upcoming"],
@@ -148,6 +147,7 @@
     ["2025-04-10", "Ostrava", "Hudební bazar", "Club", "Played"],
     ["2025-04-09", "Vratimov", "BLADES Concert", "Club", "Played"],
     ["2025-04-07", "Vratimov", "Meteor", "Pub", "Played"],
+
     ["2024-12-17", "Vratimov", "Christmas Concert - Public", "Music School", "Played"],
     ["2024-12-17", "Vratimov", "Christmas Concert - Schools", "Music School", "Played"],
     ["2024-12-17", "Vratimov", "Christmas Concert - Schools", "Music School", "Played"],
@@ -160,20 +160,12 @@
     ["2024-05-13", "Vratimov", "Spring Concert - Schools", "Music School", "Played"],
     ["2024-05-07", "Paskov", "Spring Concert - Public", "Music School", "Played"],
     ["2024-05-07", "Paskov", "Spring Concert - Schools", "Music School", "Played"],
-    ["2024-05-07", "Paskov", "Spring Concert - Schools", "Music School", "Played"],
-
-
-
-
-
-
-
-
+    ["2024-05-07", "Paskov", "Spring Concert - Schools", "Music School", "Played"]
   ];
 
   const tbody = document.getElementById('concertsBody');
   concerts.forEach(c => {
-    const badgeClass = c[4] === 'Plánováno'
+    const badgeClass = c[4] === 'Upcoming'
       ? 'badge bg-light text-dark rounded-0 font-mono'
       : 'badge bg-dark border border-secondary text-light rounded-0 font-mono opacity-75';
 
@@ -187,22 +179,22 @@
       </tr>`;
   });
 
-  // Inicializace DataTables v češtině
+  // Inicializace DataTables v angličtině
   new DataTable('#concertsTable', {
     order: [[0, 'desc']],
     pageLength: 10,
     language: {
       search: "Search:",
-      lengthMenu: "View _MENU_ of concerts",
-      info: "Viewd _START_ až _END_ from _TOTAL_ concerts",
-      infoEmpty: "No records",
-      infoFiltered: "(filtrováno z _MAX_ záznamů)",
-      zeroRecords: "No concert found",
+      lengthMenu: "Show _MENU_ concerts",
+      info: "Showing _START_ to _END_ of _TOTAL_ concerts",
+      infoEmpty: "No records available",
+      infoFiltered: "(filtered from _MAX_ total records)",
+      zeroRecords: "No matching concerts found",
       paginate: {
         first: "First",
         last: "Last",
-        next: "NEXT",
-        previous: "BEFORE"
+        next: "Next",
+        previous: "Previous"
       }
     }
   });
