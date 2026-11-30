@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BLADES | Join Us</title>
+
+  <link href="./bootstrap/css/bootstrap.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Inter:wght@300;400;600&family=Space+Mono:wght@400;700&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+  <link href="./css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <nav class="navbar navbar-expand-md navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="./index.html">BLADES</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Přepnout navigaci">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarCollapse">
+        <ul class="navbar-nav ms-auto mb-2 mb-md-0 gap-md-2">
+          <li class="nav-item"><a class="nav-link" href="./index.html"><i class="bi bi-house-door me-1"></i>Domů</a></li>
+          <li class="nav-item"><a class="nav-link" href="./about.html"><i class="bi bi-people me-1"></i>O kapele</a></li>
+          <li class="nav-item"><a class="nav-link" href="./concerts.html"><i class="bi bi-calendar-event me-1"></i>Koncerty</a></li>
+          <li class="nav-item"><a class="nav-link" href="./music.html"><i class="bi bi-vinyl me-1"></i>Hudba</a></li>
+          <li class="nav-item"><a class="nav-link" href="./gallery.html"><i class="bi bi-camera me-1"></i>Galerie</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="./booking.html"><i class="bi bi-stars me-1"></i>Join Us</a></li>
+          <li class="nav-item ms-md-2">
+            <a class="nav-link font-mono text-purple fw-bold" href="./en/booking.html">EN</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main class="container py-5">
+  <!-- BREADCRUMB NAVIGACE -->
+  <nav aria-label="breadcrumb" class="mb-4">
+    <ol class="breadcrumb font-mono small">
+      <li class="breadcrumb-item"><a href="./index.html" class="text-purple text-decoration-none">Domů</a></li>
+      <li class="breadcrumb-item active text-light" aria-current="page">Join Us</li>
+    </ol>
+  </nav>
+
+  <div class="row justify-content-center">
+    <div class="col-lg-9">
+      <div class="text-center mb-5">
+        <p class="footer-stars mb-2">☆ ☆ ☆</p>
+        <h1 class="fw-bold mb-3">JOIN US</h1>
+        <p class="opacity-75">
+          Zaregistruj se do BLADES newsletteru a staň se jehličkou. Informace o chystaných koncertech, nových nahrávkách a tajných akcích se dozvíš jako první.
+        </p>
+      </div>
+
+      <!-- KOMPLEXNÍ RESPONZIVNÍ FORMULÁŘ (11 POLÍ) -->
+      <form id="joinForm" class="p-4 p-md-5 card-blades" action="#" method="post">
+        <h2 class="h4 font-poster mb-4 border-bottom border-secondary pb-2">Vaše údaje</h2>
+
+        <div class="row g-3 mb-4">
+          <!-- 1. Text input: Jméno -->
+          <div class="col-md-6">
+            <label for="firstName" class="form-label font-mono small">Jméno a příjmení*</label>
+            <input type="text" class="form-control blades-input" id="firstName" placeholder="Tvé jméno" required>
+          </div>
+
+          <!-- 2. Text input: Příjmení / Přezdívka -->
+          <div class="col-md-6">
+            <label for="nickname" class="form-label font-mono small">Uživatelské jméno*</label>
+            <input type="text" class="form-control blades-input" id="nickname" placeholder="Jak vám máme říkat?" required>
+          </div>
+
+          <!-- 3. Input Group: E-mail -->
+          <div class="col-md-6">
+            <label for="email" class="form-label font-mono small">E-mail pro novinky *</label>
+            <div class="input-group">
+              <span class="input-group-text blades-addon"><i class="bi bi-envelope"></i></span>
+              <input type="email" class="form-control blades-input" id="email" placeholder="jmeno@email.cz" required>
+            </div>
+          </div>
+
+          <!-- 4. Input Group: Instagram -->
+          <div class="col-md-6">
+            <label for="instagram" class="form-label font-mono small">Instagram (volitelné)</label>
+            <div class="input-group">
+              <span class="input-group-text blades-addon">@</span>
+              <input type="text" class="form-control blades-input" id="instagram" placeholder="váš profil">
+            </div>
+          </div>
+
+          <!-- 5. Input Group: Město -->
+          <!-- 5. Input Group + Select: Kraj (kam máme přijet zahrát) -->
+          <div class="col-md-6">
+            <label for="regionSelect" class="form-label font-mono small">Kraj</label>
+            <div class="input-group">
+              <span class="input-group-text blades-addon"><i class="bi bi-geo-alt"></i></span>
+              <select class="form-select blades-input" id="regionSelect">
+                <option selected disabled value="">Vyberte kraj...</option>
+                <option value="moravskoslezsky">Moravskoslezský kraj</option>
+                <option value="praha">Hlavní město Praha</option>
+                <option value="stredocesky">Středočeský kraj</option>
+                <option value="jihocesky">Jihočeský kraj</option>
+                <option value="plzensky">Plzeňský kraj</option>
+                <option value="karlovarsky">Karlovarský kraj</option>
+                <option value="ustecky">Ústecký kraj</option>
+                <option value="liberecky">Liberecký kraj</option>
+                <option value="kralovehradecky">Královéhradecký kraj</option>
+                <option value="pardubicky">Pardubický kraj</option>
+                <option value="vysocina">Kraj Vysočina</option>
+                <option value="jihomoravsky">Jihomoravský kraj</option>
+                <option value="olomoucky">Olomoucký kraj</option>
+                <option value="zlinsky">Zlínský kraj</option>
+                <option value="jine">Jiné (zahraničí / jiné místo)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- 6. Select: Odkud nás znáš -->
+          <div class="col-md-6">
+            <label for="sourceSelect" class="form-label font-mono small">Odkud znáte BLADES?</label>
+            <select class="form-select blades-input" id="sourceSelect">
+              <option selected disabled value="">Vyberte možnost...</option>
+              <option value="concert">Z koncertu</option>
+              <option value="instagram">Z Instagramu/Tiktoku</option>
+              <option value="friends">Od kamarádů</option>
+              <option value="school">Ze školy</option>
+              <option value="other">Jiné</option>
+            </select>
+          </div>
+        </div>
+
+        <h2 class="h4 font-poster mb-4 border-bottom border-secondary pb-2">Co vás zajímá?</h2>
+
+        <div class="row g-4 mb-4">
+          <!-- 7. Select: Oblíbený styl -->
+          <div class="col-md-6">
+            <label for="genreSelect" class="form-label font-mono small">Váš nejoblíbenější žánr</label>
+            <select class="form-select blades-input" id="genreSelect">
+              <option value="rock">Rock</option>
+              <option value="grunge">Grunge</option>
+              <option value="punk">Punk</option>
+              <option value="all" selected>BLADES</option>
+            </select>
+          </div>
+
+          <!-- 8. Radio: Jak často chceš e-maily -->
+          <div class="col-md-6">
+            <label class="form-label font-mono small d-block">Jak často chcete dostávat e-maily?</label>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="frequency" id="freqAll" value="all" checked>
+              <label class="form-check-label small" for="freqAll">Všechny novinky a koncerty</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="frequency" id="freqMonthly" value="monthly">
+              <label class="form-check-label small" for="freqMonthly">Jen měsíční souhrn</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="frequency" id="freqBig" value="big">
+              <label class="form-check-label small" for="freqBig">Pouze velké koncerty a nová alba</label>
+            </div>
+          </div>
+
+          <!-- 9. Checkboxy: Témata novinek -->
+          <div class="col-12">
+            <label class="form-label font-mono small d-block">O čem chcete vědět jako první?</label>
+            <div class="d-flex flex-wrap gap-4">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="topicConcerts" checked>
+                <label class="form-check-label small" for="topicConcerts">Termíny koncertů</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="topicMusic" checked>
+                <label class="form-check-label small" for="topicMusic">Nová hudba</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="topicBackstage">
+                <label class="form-check-label small" for="topicBackstage">Fotky a videa</label>
+              </div>
+            </div>
+          </div>
+
+          <!-- 10. Textarea: Vzkaz / tip na cover -->
+          <div class="col-12">
+            <label for="message" class="form-label font-mono small">Vzkaz kapele</label>
+            <textarea class="form-control blades-input" id="message" rows="3" placeholder="Napiš nám cokoliv..."></textarea>
+          </div>
+
+          <!-- 11. Checkbox: Souhlas -->
+          <div class="col-12">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="gdprCheck" required>
+              <label class="form-check-label small opacity-75" for="gdprCheck">
+                Souhlasím se zasíláním novinek od kapely BLADES na můj e-mail. *
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- TLAČÍTKO ULOŽIT DOLE -->
+        <div class="d-grid d-sm-flex justify-content-sm-end gap-2 pt-3 border-top border-secondary">
+          <button type="reset" class="btn btn-outline-blades">Vymazat</button>
+          <button type="submit" class="btn btn-blades"><i class="bi bi-check2-circle me-2"></i>Uložit</button>
+        </div>
+      </form>
+      <!-- POTVRZOVACÍ HLÁŠKA (zobrazí se po kliknutí na Uložit) -->
+      <div id="formSuccess" class="alert alert-dark border-light rounded-0 font-mono small mt-4 d-none" role="alert">
+        <i class="bi bi-stars text-purple me-2"></i>
+        <strong>Děkujeme!</strong> Nyní jste oficialně jehličkou! Brzy se ozveme!
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="py-4 mt-5">
+  <div class="container text-center">
+    <div class="footer-stars mb-2">☆ ☆ ☆</div>
+    <p class="font-mono mb-2">
+      <a href="https://instagram.com/ostre.jehlici" target="_blank" class="text-decoration-none text-light">
+        <i class="bi bi-instagram me-2 text-purple"></i>@ostre.jehlici
+      </a>
+    </p>
+    <p class="small opacity-50 mb-0">&copy; 2026 BLADES &bull; Ostrava</p>
+  </div>
+</footer>
+
+<script src="./bootstrap/js/bootstrap.bundle.min.js"></script>
+<script>
+  document.getElementById('joinForm').addEventListener('submit', function(e) {
+    e.preventDefault(); // Zabrání znovunačtení stránky
+    document.getElementById('formSuccess').classList.remove('d-none'); // Ukáže hlášku
+    this.reset(); // Vymaže políčka formuláře
+  });
+</script>
+</body>
+</html>

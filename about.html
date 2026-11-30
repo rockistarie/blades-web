@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BLADES | O kapele</title>
+
+  <link href="./bootstrap/css/bootstrap.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Inter:wght@300;400;600&family=Space+Mono:wght@400;700&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+  <link href="./css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <nav class="navbar navbar-expand-md navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="./index.html">BLADES</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Přepnout navigaci">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarCollapse">
+        <ul class="navbar-nav ms-auto mb-2 mb-md-0 gap-md-2">
+          <li class="nav-item"><a class="nav-link" href="./index.html"><i class="bi bi-house-door me-1"></i>Domů</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="./about.html"><i class="bi bi-people me-1"></i>O kapele</a></li>
+          <li class="nav-item"><a class="nav-link" href="./concerts.html"><i class="bi bi-calendar-event me-1"></i>Koncerty</a></li>
+          <li class="nav-item"><a class="nav-link" href="./music.html"><i class="bi bi-vinyl me-1"></i>Hudba</a></li>
+          <li class="nav-item"><a class="nav-link" href="./gallery.html"><i class="bi bi-camera me-1"></i>Galerie</a></li>
+          <li class="nav-item"><a class="nav-link" href="./booking.html"><i class="bi bi-stars me-1"></i>Join Us</a></li>
+          <li class="nav-item ms-md-2">
+            <a class="nav-link font-mono text-purple fw-bold" href="./en/about.html">EN</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main class="container py-5">
+  <!-- BREADCRUMB NAVIGACE -->
+  <nav aria-label="breadcrumb" class="mb-4">
+    <ol class="breadcrumb font-mono small">
+      <li class="breadcrumb-item"><a href="./index.html" class="text-purple text-decoration-none">Domů</a></li>
+      <li class="breadcrumb-item active text-light" aria-current="page">O kapele</li>
+    </ol>
+  </nav>
+
+  <div class="text-center mb-5">
+    <p class="footer-stars mb-2">☆ ☆ ☆</p>
+    <h1 class="fw-bold mb-3">O KAPELE</h1>
+    <p class="opacity-75 col-lg-8 mx-auto">
+      Rock / Grunge / Punk z Moravskoslezského kraje. Zjistěte více o naší tvorbě a obsazení..
+    </p>
+  </div>
+
+  <!-- POVINNÉ 3 TABY (NAVS & TABS) -->
+  <ul class="nav nav-tabs blades-tabs justify-content-center mb-4" id="aboutTabs" role="tablist">
+    <li class="nav-item" role="presentation">
+      <button class="nav-link active" id="story-tab" data-bs-toggle="tab" data-bs-target="#story" type="button" role="tab" aria-controls="story" aria-selected="true">
+        <i class="bi bi-book me-2"></i>Příběh
+      </button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="members-tab" data-bs-toggle="tab" data-bs-target="#members" type="button" role="tab" aria-controls="members" aria-selected="false">
+        <i class="bi bi-music-note-list me-2"></i>Sestava
+      </button>
+    </li>
+    <li class="nav-item" role="presentation">
+      <button class="nav-link" id="gear-tab" data-bs-toggle="tab" data-bs-target="#gear" type="button" role="tab" aria-controls="gear" aria-selected="false">
+        <i class="bi bi-speaker me-2"></i>Žánr
+      </button>
+    </li>
+  </ul>
+
+  <!-- OBSAH TABŮ -->
+  <div class="tab-content p-4 p-md-5 card-blades" id="aboutTabsContent">
+
+    <!-- TAB 1: PŘÍBĚH -->
+    <div class="tab-pane fade show active" id="story" role="tabpanel" aria-labelledby="story-tab">
+      <div class="row align-items-center g-4">
+        <div class="col-md-5">
+          <img src="./img/blades7.jpg" class="img-fluid border border-secondary w-100" style="object-fit: cover; max-height: 320px;" alt="Atmosféra kapely BLADES">
+        </div>
+        <div class="col-md-7">
+          <p class="font-mono small text-purple mb-1">ZE ZKUŠEBNY NA PODIUM</p>
+          <h2 class="h3 font-poster mb-3">Jak vznikla kapela BLADES</h2>
+          <p class="opacity-75">
+            Jsme rocková kapela z Moravskoslezkého kraje. Dali jsme se dohromady během studia na ZUŠ a v létě 2024 přišel
+            poprvé nápad založit vlastní kapelu. Ze začatku jsme pracovali především s covery a v zimě 2024 jsme poprvé
+            společně vystoupili v rámci Vánočniho koncertu. Náš první vlastní koncert jsme odehrali 10.4.2025.
+
+          </p>
+          <p class="opacity-75 mb-4">
+            V současné době se věnujeme vlastní tvorbě, kterou již brzy představíme publiku.
+          </p>
+          <a href="./concerts.html" class="btn btn-blades btn-sm"><i class="bi bi-calendar-event me-2"></i>Kde hrajeme</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 2: SESTAVA -->
+    <div class="tab-pane fade" id="members" role="tabpanel" aria-labelledby="members-tab">
+      <p class="font-mono small text-purple text-center mb-4">☆ ☆ ☆</p>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 text-center">
+        <div class="col">
+          <div class="border border-secondary h-100 d-flex flex-column">
+            <img src="./img/blades11.jpg" class="w-100 border-bottom border-secondary" style="height: 200px; object-fit: cover;" alt="Kytara Marina">
+            <div class="p-3 flex-grow-1">
+              <h3 class="h4 font-poster">Marina</h3>
+              <p class="font-mono small text-purple mb-2">Zpěv / Kytara</p>
+              <p class="small opacity-75 mb-0">Marina je studentka, zpěvačka a rytmická kytaristka kapely.
+                Hudbě se věnuje čtvrtým rokem a svým hlasem i doprovodnou kytarou dodává skladbám tu správnou energii.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="border border-secondary h-100 d-flex flex-column">
+            <img src="./img/blades16.jpg" class="w-100 border-bottom border-secondary" style="height: 200px; object-fit: cover;" alt="Kytara Sára">
+            <div class="p-3 flex-grow-1">
+              <h3 class="h4 font-poster">Sára</h3>
+              <p class="font-mono small text-purple mb-2">Kytara / Zpěv</p>
+              <p class="small opacity-75 mb-0">Sára je studentka, multiinstrumentalistka a sólová kytaristka, která se v BLADES občas představí i zpěvem.
+                Kytaře se věnuje pátým rokem, v hudbě se ale pohybuje mnohem déle a zkušenosti sbírá v různých kapelách napříč žánry.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="border border-secondary h-100 d-flex flex-column">
+            <img src="./img/blades14.jpg" class="w-100 border-bottom border-secondary" style="height: 200px; object-fit: cover;" alt="Bicí Sabina">
+            <div class="p-3 flex-grow-1">
+              <h3 class="h4 font-poster">Sabina</h3>
+              <p class="font-mono small text-purple mb-2">Bicí</p>
+              <p class="small opacity-75 mb-0">Sabča je bubenice, studentka a multiinstrumentalistka, která se nebojí žádného žánru a sbíra zkušenosti
+                v různých uskupeních. Hře na bicí se věnuje
+              čtvrtým rokem, ale v hudbě samotné figuruje již 13 let. </p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="border border-secondary h-100 d-flex flex-column">
+            <img src="./img/blades15.jpg" class="w-100 border-bottom border-secondary" style="height: 200px; object-fit: cover;" alt="Basa">
+            <div class="p-3 flex-grow-1">
+              <h3 class="h4 font-poster">Jakub</h3>
+              <p class="font-mono small text-purple mb-2">Basa</p>
+              <p class="small opacity-75 mb-0">Jakub je zkušený basista, který kapele dodává pevný základ.
+                Díky svému hudebnímu přehledu a jistotě posouvá zvuk BLADES na
+                vyšší úroveň.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 3: VYBAVENÍ & STYL -->
+    <div class="tab-pane fade" id="gear" role="tabpanel" aria-labelledby="gear-tab">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <h3 class="h4 font-poster mb-3"><i class="bi bi-soundwave text-purple me-2"></i>Náš zvuk</h3>
+          <p class="opacity-75">
+            Pohybujeme se na pomezí <strong>rocku, grunge a punku</strong>. Baví nás experimentovat s hlasy
+            i melodickými linkami.
+          </p>
+          <ul class="list-unstyled font-mono small opacity-75">
+            <li class="mb-2"><i class="bi bi-star text-purple me-2"></i>Žánry: Rock / Grunge / Punk</li>
+            <li class="mb-2"><i class="bi bi-star text-purple me-2"></i>Repertoár: Vlastní tvorba + vybrané covery</li>
+            <li><i class="bi bi-star text-purple me-2"></i>Délka setu: 30 – 60 minut</li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <h3 class="h4 font-poster mb-3"><i class="bi bi-sliders text-purple me-2"></i>Pro pořadatele</h3>
+          <p class="opacity-75">
+            Hrajeme v klubech, na festivalech, charitativních akcích i městských slavnostech.
+            Vlastní nástroje a základní aparaturu si vozíme s sebou.
+          </p>
+          <button type="button" class="btn btn-outline-blades btn-sm mt-2" data-bs-toggle="modal" data-bs-target="#contactModal">
+            <i class="bi bi-envelope me-2"></i>Kontakt pro pořadatele
+          </button>
+
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+<!-- MODÁLNÍ OKNO: KONTAKT PRO POŘADATELE -->
+<div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title font-poster" id="contactModalLabel">
+          <i class="bi bi-envelope-paper me-2 text-purple"></i>Kontakt & Booking
+        </h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Zavřít"></button>
+      </div>
+      <div class="modal-body">
+        <p class="small opacity-75 mb-3">
+          Chcete BLADES na svém koncertě, festivalu nebo jiné akci? Ozvěte se nám přímo:
+        </p>
+        <ul class="list-unstyled font-mono small mb-3">
+          <li class="mb-2">
+            <i class="bi bi-envelope me-2 text-purple"></i>
+            <a href="mailto:booking@bladesband.cz" class="text-light text-decoration-none">ostre.jehlici@gmail.com</a>
+          </li>
+          <li class="mb-2">
+            <i class="bi bi-instagram me-2 text-purple"></i>
+            <a href="https://instagram.com/ostre.jehlici" target="_blank" class="text-light text-decoration-none">@ostre.jehlici</a>
+          </li>
+          <li class="mb-2">
+            <i class="bi bi-geo-alt me-2 text-purple"></i>Ostrava / Moravskoslezský kraj
+          </li>
+        </ul>
+        <p class="small opacity-50 mb-0 border-top border-secondary pt-2">
+          Do zprávy prosím uveďte termín, místo konání a přibližnou délku setu.
+        </p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline-blades btn-sm" data-bs-dismiss="modal">Zavřít</button>
+        <a href="mailto:booking@bladesband.cz" class="btn btn-blades btn-sm">
+          <i class="bi bi-send me-1"></i>Napsat e-mail
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="py-4 mt-5">
+  <div class="container text-center">
+    <div class="footer-stars mb-2">☆ ☆ ☆</div>
+    <p class="font-mono mb-2">
+      <a href="https://instagram.com/ostre.jehlici" target="_blank" class="text-decoration-none text-light">
+        <i class="bi bi-instagram me-2 text-purple"></i>@ostre.jehlici
+      </a>
+    </p>
+    <p class="small opacity-50 mb-0">&copy; 2026 BLADES &bull; Ostrava </p>
+  </div>
+</footer>
+
+<script src="./bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
