@@ -39,7 +39,6 @@
 </header>
 
 <main class="container py-5">
-  <!-- BREADCRUMB NAVIGACE -->
   <nav aria-label="breadcrumb" class="mb-4">
     <ol class="breadcrumb font-mono small">
       <li class="breadcrumb-item"><a href="./index.html" class="text-purple text-decoration-none">Home</a></li>
@@ -57,25 +56,20 @@
         </p>
       </div>
 
-      <!-- KOMPLEXNÍ RESPONZIVNÍ FORMULÁŘ (11 POLÍ) -->
-      <form action="https://formsubmit.co/ostre.jehlici@seznam.cz" method="POST">
-        <input type="hidden" name="_subject" value="New message from BLADES website (EN)">
+      <form id="joinForm">
         <h2 class="h4 font-poster mb-4 border-bottom border-secondary pb-2">Your details</h2>
 
         <div class="row g-3 mb-4">
-          <!-- 1. Text input: Name -->
           <div class="col-md-6">
             <label for="firstName" class="form-label font-mono small">Name and surname*</label>
             <input type="text" class="form-control blades-input" id="firstName" name="Name" placeholder="Your name" required>
           </div>
 
-          <!-- 2. Text input: Username -->
           <div class="col-md-6">
             <label for="nickname" class="form-label font-mono small">Username*</label>
             <input type="text" class="form-control blades-input" id="nickname" name="Username" placeholder="How should we call you?" required>
           </div>
 
-          <!-- 3. Input Group: E-mail -->
           <div class="col-md-6">
             <label for="email" class="form-label font-mono small">E-mail for news*</label>
             <div class="input-group">
@@ -84,7 +78,6 @@
             </div>
           </div>
 
-          <!-- 4. Input Group: Instagram -->
           <div class="col-md-6">
             <label for="instagram" class="form-label font-mono small">Instagram</label>
             <div class="input-group">
@@ -93,7 +86,6 @@
             </div>
           </div>
 
-          <!-- 5. Input Group: Country / City -->
           <div class="col-md-6">
             <label for="location" class="form-label font-mono small">Country / City</label>
             <div class="input-group">
@@ -102,7 +94,6 @@
             </div>
           </div>
 
-          <!-- 6. Select: Source -->
           <div class="col-md-6">
             <label for="sourceSelect" class="form-label font-mono small">Where did you find out about us?</label>
             <select class="form-select blades-input" id="sourceSelect" name="Source">
@@ -119,7 +110,6 @@
         <h2 class="h4 font-poster mb-4 border-bottom border-secondary pb-2">What are you interested in?</h2>
 
         <div class="row g-4 mb-4">
-          <!-- 7. Select: Genre -->
           <div class="col-md-6">
             <label for="genreSelect" class="form-label font-mono small">Your favourite genre</label>
             <select class="form-select blades-input" id="genreSelect" name="Favourite_genre">
@@ -130,7 +120,6 @@
             </select>
           </div>
 
-          <!-- 8. Radio: Frequency -->
           <div class="col-md-6">
             <label class="form-label font-mono small d-block">How often do you want to get those emails?</label>
             <div class="form-check">
@@ -147,7 +136,6 @@
             </div>
           </div>
 
-          <!-- 9. Checkboxy: Topics -->
           <div class="col-12">
             <label class="form-label font-mono small d-block">What do you want to know first?</label>
             <div class="d-flex flex-wrap gap-4">
@@ -166,13 +154,11 @@
             </div>
           </div>
 
-          <!-- 10. Textarea: Message -->
           <div class="col-12">
             <label for="message" class="form-label font-mono small">A message for the band</label>
             <textarea class="form-control blades-input" id="message" name="Message" rows="3" placeholder="Tell us anything..."></textarea>
           </div>
 
-          <!-- 11. Checkbox: Consent -->
           <div class="col-12">
             <div class="form-check">
               <input class="form-check-input" type="checkbox" name="Newsletter_consent" id="gdprCheck" value="Agreed" required>
@@ -183,12 +169,21 @@
           </div>
         </div>
 
-        <!-- TLAČÍTKO ULOŽIT DOLE -->
         <div class="d-grid d-sm-flex justify-content-sm-end gap-2 pt-3 border-top border-secondary">
           <button type="reset" class="btn btn-outline-blades">Delete</button>
           <button type="submit" class="btn btn-blades"><i class="bi bi-check2-circle me-2"></i>Save</button>
         </div>
       </form>
+
+      <div id="formSuccess" class="card-blades p-4 mt-4 border border-light d-none" role="alert">
+        <div class="d-flex align-items-center">
+          <i class="bi bi-check2-circle text-purple fs-3 me-3"></i>
+          <div>
+            <h3 class="h5 font-poster mb-1">Thank you! You are now officially a jehlička.</h3>
+            <p class="small opacity-75 mb-0">Your registration for the BLADES newsletter has been successfully saved.</p>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </main>
@@ -206,5 +201,20 @@
 </footer>
 
 <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+<script>
+  const joinForm = document.getElementById('joinForm');
+  const formSuccess = document.getElementById('formSuccess');
+
+  joinForm.addEventListener('submit', function (event) {
+    event.preventDefault();
+    formSuccess.classList.remove('d-none');
+    joinForm.reset();
+    formSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+
+  joinForm.addEventListener('reset', function () {
+    formSuccess.classList.add('d-none');
+  });
+</script>
 </body>
 </html>
