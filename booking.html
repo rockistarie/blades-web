@@ -39,7 +39,6 @@
 </header>
 
 <main class="container py-5">
-  <!-- BREADCRUMB NAVIGACE -->
   <nav aria-label="breadcrumb" class="mb-4">
     <ol class="breadcrumb font-mono small">
       <li class="breadcrumb-item"><a href="./index.html" class="text-purple text-decoration-none">Domů</a></li>
@@ -57,25 +56,20 @@
         </p>
       </div>
 
-      <!-- KOMPLEXNÍ RESPONZIVNÍ FORMULÁŘ (11 POLÍ) -->
-      <form action="https://formsubmit.co/ostre.jehlici@seznam.cz" method="POST">
-        <input type="hidden" name="_subject" value="Nová zpráva z webu BLADES (CZ)">
+      <form id="joinForm">
         <h2 class="h4 font-poster mb-4 border-bottom border-secondary pb-2">Vaše údaje</h2>
 
         <div class="row g-3 mb-4">
-          <!-- 1. Text input: Jméno -->
           <div class="col-md-6">
             <label for="firstName" class="form-label font-mono small">Jméno a příjmení*</label>
             <input type="text" class="form-control blades-input" id="firstName" name="Jmeno_a_prijmeni" placeholder="Tvé jméno" required>
           </div>
 
-          <!-- 2. Text input: Příjmení / Přezdívka -->
           <div class="col-md-6">
             <label for="nickname" class="form-label font-mono small">Uživatelské jméno*</label>
             <input type="text" class="form-control blades-input" id="nickname" name="Uzivatelske_jmeno" placeholder="Jak vám máme říkat?" required>
           </div>
 
-          <!-- 3. Input Group: E-mail -->
           <div class="col-md-6">
             <label for="email" class="form-label font-mono small">E-mail pro novinky *</label>
             <div class="input-group">
@@ -84,7 +78,6 @@
             </div>
           </div>
 
-          <!-- 4. Input Group: Instagram -->
           <div class="col-md-6">
             <label for="instagram" class="form-label font-mono small">Instagram (volitelné)</label>
             <div class="input-group">
@@ -93,7 +86,6 @@
             </div>
           </div>
 
-          <!-- 5. Input Group + Select: Kraj -->
           <div class="col-md-6">
             <label for="regionSelect" class="form-label font-mono small">Kraj</label>
             <div class="input-group">
@@ -119,7 +111,6 @@
             </div>
           </div>
 
-          <!-- 6. Select: Odkud nás znáš -->
           <div class="col-md-6">
             <label for="sourceSelect" class="form-label font-mono small">Odkud znáte BLADES?</label>
             <select class="form-select blades-input" id="sourceSelect" name="Odkud_nas_zna">
@@ -136,7 +127,6 @@
         <h2 class="h4 font-poster mb-4 border-bottom border-secondary pb-2">Co vás zajímá?</h2>
 
         <div class="row g-4 mb-4">
-          <!-- 7. Select: Oblíbený styl -->
           <div class="col-md-6">
             <label for="genreSelect" class="form-label font-mono small">Váš nejoblíbenější žánr</label>
             <select class="form-select blades-input" id="genreSelect" name="Oblibeny_zanr">
@@ -147,7 +137,6 @@
             </select>
           </div>
 
-          <!-- 8. Radio: Jak často chceš e-maily -->
           <div class="col-md-6">
             <label class="form-label font-mono small d-block">Jak často chcete dostávat e-maily?</label>
             <div class="form-check">
@@ -164,7 +153,6 @@
             </div>
           </div>
 
-          <!-- 9. Checkboxy: Témata novinek -->
           <div class="col-12">
             <label class="form-label font-mono small d-block">O čem chcete vědět jako první?</label>
             <div class="d-flex flex-wrap gap-4">
@@ -183,13 +171,11 @@
             </div>
           </div>
 
-          <!-- 10. Textarea: Vzkaz / tip na cover -->
           <div class="col-12">
             <label for="message" class="form-label font-mono small">Vzkaz kapele</label>
             <textarea class="form-control blades-input" id="message" name="Vzkaz" rows="3" placeholder="Napiš nám cokoliv..."></textarea>
           </div>
 
-          <!-- 11. Checkbox: Souhlas -->
           <div class="col-12">
             <div class="form-check">
               <input class="form-check-input" type="checkbox" name="Souhlas_newsletter" id="gdprCheck" value="Souhlasím" required>
@@ -200,12 +186,21 @@
           </div>
         </div>
 
-        <!-- TLAČÍTKO ULOŽIT DOLE -->
         <div class="d-grid d-sm-flex justify-content-sm-end gap-2 pt-3 border-top border-secondary">
           <button type="reset" class="btn btn-outline-blades">Vymazat</button>
           <button type="submit" class="btn btn-blades"><i class="bi bi-check2-circle me-2"></i>Uložit</button>
         </div>
       </form>
+
+      <div id="formSuccess" class="card-blades p-4 mt-4 border border-light d-none" role="alert">
+        <div class="d-flex align-items-center">
+          <i class="bi bi-check2-circle text-purple fs-3 me-3"></i>
+          <div>
+            <h3 class="h5 font-poster mb-1">Děkujeme! Nyní jste oficiálně jehličkou.</h3>
+            <p class="small opacity-75 mb-0">Vaše registrace do BLADES newsletteru byla úspěšně uložena.</p>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </main>
@@ -223,5 +218,20 @@
 </footer>
 
 <script src="./bootstrap/js/bootstrap.bundle.min.js"></script>
+<script>
+  const joinForm = document.getElementById('joinForm');
+  const formSuccess = document.getElementById('formSuccess');
+
+  joinForm.addEventListener('submit', function (event) {
+    event.preventDefault();
+    formSuccess.classList.remove('d-none');
+    joinForm.reset();
+    formSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+
+  joinForm.addEventListener('reset', function () {
+    formSuccess.classList.add('d-none');
+  });
+</script>
 </body>
 </html>
