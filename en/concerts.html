@@ -80,6 +80,13 @@
       </table>
     </div>
   </div>
+
+  <!-- DALŠÍ STYLY TLAČÍTEK -->
+  <div class="d-flex flex-wrap justify-content-center gap-2 mt-4">
+    <a href="./booking.html" class="btn btn-blades"><i class="bi bi-bell me-2"></i>Notify me about new concerts</a>
+    <a href="https://instagram.com/ostre.jehlici" target="_blank" class="btn btn-outline-blades"><i class="bi bi-instagram me-2"></i>Concert photos on IG</a>
+    <a href="./gallery.html" class="btn btn-link text-purple">Gallery <i class="bi bi-arrow-right"></i></a>
+  </div>
 </main>
 
 <footer class="py-4 mt-5">
@@ -105,16 +112,17 @@
   const concerts = [
     ["2027-06-25", "Ostrava", "Hudební bazar - Summer Kickoff", "Open-air", "Upcoming"],
     ["2027-01-08", "Ostrava", "BLADES Concert", "Club", "Upcoming"],
+    ["2026-12-19", "Ostrava", "BLADES Concert", "Club", "Upcoming"],
     ["2026-12-18", "Frýdek-Místek", "BLADES Concert", "Club", "Upcoming"],
     ["2026-12-12", "Ostrava", "BLADES Concert", "Club", "Upcoming"],
 
-    ["2026-12-15", "Paskov", "School Event", "Elementary School", "Played"],
-    ["2026-12-05", "Havířov", "Private Event", "Jazz Club", "Played"],
-    ["2026-12-06", "Ostrava", "Christmas Charity Party", "NOX", "Played"],
+    ["2026-12-15", "Paskov", "School Event", "Elementary School", "Upcoming"],
+    ["2026-12-05", "Havířov", "Private Event", "Jazz Club", "Upcoming"],
+    ["2026-12-06", "Ostrava", "Christmas Charity Party", "NOX", "Upcoming"],
 
     ["2026-12-15", "Vratimov", "Christmas Concert - Public", "Music School", "Upcoming"],
     ["2026-12-15", "Vratimov", "Christmas Concert - Schools", "Music School", "Upcoming"],
-    ["2026-12-15", "Vratimov", "Christmas Concert - Schools", "Music School", "Upcoming"],
+    ["2026-12-16", "Vratimov", "Christmas Concert - Schools", "Music School", "Upcoming"],
 
     ["2026-11-18", "Ostrava", "Students' Day", "School Event", "Played"],
     ["2026-09-26", "Vratimov", "Private Event", "Club", "Played"],
@@ -128,7 +136,7 @@
 
     ["2025-12-16", "Vratimov", "Christmas Concert - Public", "Music School", "Played"],
     ["2025-12-16", "Vratimov", "Christmas Concert - Schools", "Music School", "Played"],
-    ["2025-12-16", "Vratimov", "Christmas Concert - Schools", "Music School", "Played"],
+    ["2025-12-17", "Vratimov", "Christmas Concert - Schools", "Music School", "Played"],
     ["2025-12-15", "Paskov", "School Event 2", "Elementary School", "Played"],
     ["2025-12-15", "Paskov", "School Event", "Elementary School", "Played"],
     ["2025-12-05", "Havířov", "Private Event", "Jazz Club", "Played"],
@@ -140,27 +148,27 @@
     ["2025-05-31", "Havířov", "Castle Festival", "Festival", "Played"],
     ["2025-05-13", "Vratimov", "Spring Concert - Public", "Music School", "Played"],
     ["2025-05-13", "Vratimov", "Spring Concert - Schools", "Music School", "Played"],
-    ["2025-05-13", "Vratimov", "Spring Concert - Schools", "Music School", "Played"],
+    ["2025-05-14", "Vratimov", "Spring Concert - Schools", "Music School", "Played"],
     ["2025-05-07", "Paskov", "Spring Concert - Public", "Music School", "Played"],
     ["2025-05-07", "Paskov", "Spring Concert - Schools", "Music School", "Played"],
-    ["2025-05-07", "Paskov", "Spring Concert - Schools", "Music School", "Played"],
+    ["2025-05-08", "Paskov", "Spring Concert - Schools", "Music School", "Played"],
     ["2025-04-10", "Ostrava", "Hudební bazar", "Club", "Played"],
     ["2025-04-09", "Vratimov", "BLADES Concert", "Club", "Played"],
     ["2025-04-07", "Vratimov", "Meteor", "Pub", "Played"],
 
     ["2024-12-17", "Vratimov", "Christmas Concert - Public", "Music School", "Played"],
     ["2024-12-17", "Vratimov", "Christmas Concert - Schools", "Music School", "Played"],
-    ["2024-12-17", "Vratimov", "Christmas Concert - Schools", "Music School", "Played"],
+    ["2024-12-18", "Vratimov", "Christmas Concert - Schools", "Music School", "Played"],
     ["2024-12-11", "Paskov", "Christmas Concert - Public", "Music School", "Played"],
     ["2024-12-11", "Paskov", "Christmas Concert - Schools", "Music School", "Played"],
-    ["2024-12-11", "Paskov", "Christmas Concert - Schools", "Music School", "Played"],
+    ["2024-12-12", "Paskov", "Christmas Concert - Schools", "Music School", "Played"],
 
     ["2024-05-13", "Vratimov", "Spring Concert - Public", "Music School", "Played"],
     ["2024-05-13", "Vratimov", "Spring Concert - Schools", "Music School", "Played"],
-    ["2024-05-13", "Vratimov", "Spring Concert - Schools", "Music School", "Played"],
+    ["2024-05-14", "Vratimov", "Spring Concert - Schools", "Music School", "Played"],
     ["2024-05-07", "Paskov", "Spring Concert - Public", "Music School", "Played"],
     ["2024-05-07", "Paskov", "Spring Concert - Schools", "Music School", "Played"],
-    ["2024-05-07", "Paskov", "Spring Concert - Schools", "Music School", "Played"]
+    ["2024-05-08", "Paskov", "Spring Concert - Schools", "Music School", "Played"]
   ];
 
   const tbody = document.getElementById('concertsBody');
