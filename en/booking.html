@@ -207,8 +207,8 @@
 
   joinForm.addEventListener('submit', function (event) {
     event.preventDefault();
-    formSuccess.classList.remove('d-none');
     joinForm.reset();
+    formSuccess.classList.remove('d-none');
     formSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
   });
 
