@@ -80,6 +80,13 @@
       </table>
     </div>
   </div>
+
+  <!-- DALŠÍ STYLY TLAČÍTEK -->
+  <div class="d-flex flex-wrap justify-content-center gap-2 mt-4">
+    <a href="./booking.html" class="btn btn-blades"><i class="bi bi-bell me-2"></i>Chci vědět o nových koncertech</a>
+    <a href="https://instagram.com/ostre.jehlici" target="_blank" class="btn btn-outline-blades"><i class="bi bi-instagram me-2"></i>Fotky z koncertů na IG</a>
+    <a href="./gallery.html" class="btn btn-link text-purple">Galerie <i class="bi bi-arrow-right"></i></a>
+  </div>
 </main>
 
 <footer class="py-4 mt-5">
@@ -105,24 +112,25 @@
   const concerts = [
 
     //možna budou tyto
-    ["2027-06-25", "Ostrava", "Hudební bazar - vítaní prázdnin", "Open-air", "Odehráno"],
+    ["2027-06-25", "Ostrava", "Hudební bazar - vítaní prázdnin", "Open-air", "Plánováno"],
     ["2027-01-08", "Ostrava", "Koncert Blades", "Klub", "Plánováno"],
+    ["2026-12-19", "Ostrava", "Koncert Blades", "Klub", "Plánováno"],
     ["2026-12-18", "Frýdek-Místek", "Koncert Blades", "Klub", "Plánováno"],
     ["2026-12-12", "Ostrava", "Koncert Blades", "Klub", "Plánováno"],
 
 
     //fejk info opet
-    ["2026-12-15", "Paskov", "Školní akce", "ZŠ", "Odehráno"],
-    ["2026-12-05", "Havířov", "Soukromá akce", "Jazz Club", "Odehráno"],
-    ["2026-12-06", "Ostrava", "Vánoční charitativní večírek", "NOX", "Odehráno"],
+    ["2026-12-15", "Paskov", "Školní akce", "ZŠ", "Plánováno"],
+    ["2026-12-05", "Havířov", "Soukromá akce", "Jazz Club", "Plánováno"],
+    ["2026-12-06", "Ostrava", "Vánoční charitativní večírek", "NOX", "Plánováno"],
 
 
     //realne info
     ["2026-12-15", "Vratimov", "Vánoční koncert - pro veřejnost", "ZUŠ", "Plánováno"],
     ["2026-12-15", "Vratimov", "Vánoční koncert - pro školy", "ZUŠ", "Plánováno"],
-    ["2026-12-15", "Vratimov", "Vánoční koncert - pro školy", "ZUŠ", "Plánováno"],
+    ["2026-12-16", "Vratimov", "Vánoční koncert - pro školy", "ZUŠ", "Plánováno"],
 
-    ["2026-11-18", "Ostrava", "Den Studentsva", "Školní akce", "Odehráno"],
+    ["2026-11-18", "Ostrava", "Den Studentstva", "Školní akce", "Odehráno"],
     ["2026-09-26", "Vratimov", "Soukromá akce", "Klub", "Odehráno"],
 
     ["2026-07-17", "Těrlicko", "Ski Wake Park", "Open-air", "Odehráno"],
@@ -134,7 +142,7 @@
 
     ["2025-12-16", "Vratimov", "Vánoční koncert - pro veřejnost", "ZUŠ", "Odehráno"],
     ["2025-12-16", "Vratimov", "Vánoční koncert - pro školy", "ZUŠ", "Odehráno"],
-    ["2025-12-16", "Vratimov", "Vánoční koncert - pro školy", "ZUŠ", "Odehráno"],
+    ["2025-12-17", "Vratimov", "Vánoční koncert - pro školy", "ZUŠ", "Odehráno"],
     ["2025-12-15", "Paskov", "Školní akce 2", "ZŠ", "Odehráno"],
     ["2025-12-15", "Paskov", "Školní akce", "ZŠ", "Odehráno"],
     ["2025-12-05", "Havířov", "Soukromá akce", "Jazz Club", "Odehráno"],
@@ -146,29 +154,29 @@
     ["2025-05-31", "Havířov", "Zámecký festival", "Festival", "Odehráno"],
     ["2025-05-13", "Vratimov", "Jarní koncert - pro veřejnost", "ZUŠ", "Odehráno"],
     ["2025-05-13", "Vratimov", "Jarní koncert - pro školy", "ZUŠ", "Odehráno"],
-    ["2025-05-13", "Vratimov", "Jarní koncert - pro školy", "ZUŠ", "Odehráno"],
+    ["2025-05-14", "Vratimov", "Jarní koncert - pro školy", "ZUŠ", "Odehráno"],
     ["2025-05-07", "Paskov", "Jarní koncert - pro veřejnost", "ZUŠ", "Odehráno"],
     ["2025-05-07", "Paskov", "Jarní koncert - pro školy", "ZUŠ", "Odehráno"],
-    ["2025-05-07", "Paskov", "Jarní koncert - pro školy", "ZUŠ", "Odehráno"],
+    ["2025-05-08", "Paskov", "Jarní koncert - pro školy", "ZUŠ", "Odehráno"],
     ["2025-04-10", "Ostrava", "Hudební bazar", "Klub", "Odehráno"],
     ["2025-04-09", "Vratimov", "Koncert Blades", "Klub", "Odehráno"],
     ["2025-04-07", "Vratimov", "Meteor", "Hospůdka", "Odehráno"],
     ["2024-12-17", "Vratimov", "Vánoční koncert - pro veřejnost", "ZUŠ", "Odehráno"],
     ["2024-12-17", "Vratimov", "Vánoční koncert - pro školy", "ZUŠ", "Odehráno"],
-    ["2024-12-17", "Vratimov", "Vánoční koncert - pro školy", "ZUŠ", "Odehráno"],
+    ["2024-12-18", "Vratimov", "Vánoční koncert - pro školy", "ZUŠ", "Odehráno"],
     ["2024-12-11", "Paskov", "Vánoční koncert - pro veřejnost", "ZUŠ", "Odehráno"],
     ["2024-12-11", "Paskov", "Vánoční koncert - pro školy", "ZUŠ", "Odehráno"],
-    ["2024-12-11", "Paskov", "Vánoční koncert - pro školy", "ZUŠ", "Odehráno"],
+    ["2024-12-12", "Paskov", "Vánoční koncert - pro školy", "ZUŠ", "Odehráno"],
 
 
 
     //dalsi koncerty opakovnicko
     ["2024-05-13", "Vratimov", "Jarní koncert - pro veřejnost", "ZUŠ", "Odehráno"],
     ["2024-05-13", "Vratimov", "Jarní koncert - pro školy", "ZUŠ", "Odehráno"],
-    ["2024-05-13", "Vratimov", "Jarní koncert - pro školy", "ZUŠ", "Odehráno"],
+    ["2024-05-14", "Vratimov", "Jarní koncert - pro školy", "ZUŠ", "Odehráno"],
     ["2024-05-07", "Paskov", "Jarní koncert - pro veřejnost", "ZUŠ", "Odehráno"],
     ["2024-05-07", "Paskov", "Jarní koncert - pro školy", "ZUŠ", "Odehráno"],
-    ["2024-05-07", "Paskov", "Jarní koncert - pro školy", "ZUŠ", "Odehráno"],
+    ["2024-05-08", "Paskov", "Jarní koncert - pro školy", "ZUŠ", "Odehráno"],
   ];
 
   const tbody = document.getElementById('concertsBody');
